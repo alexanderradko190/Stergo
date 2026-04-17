@@ -60,4 +60,4 @@ docker compose exec app composer seed
 
 ### 8) Приложение доступно по ссылке
 
-(http://localhost:8080/statistics/utm/list)
+http://localhost:8080/statistics/utm/list
