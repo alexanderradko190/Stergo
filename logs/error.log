@@ -1,0 +1,1769 @@
+2026-04-16 17:32:32 warning: chmod() [<a href='https://secure.php.net/function.chmod'>function.chmod</a>]: Operation not permitted
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 399
+Cake\Cache\Engine\FileEngine->_setKey() /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 123
+Cake\Cache\Engine\FileEngine->set() /var/www/html/vendor/cakephp/debug_kit/src/Cache/Engine/DebugEngine.php, line 151
+DebugKit\Cache\Engine\DebugEngine->set() /var/www/html/vendor/cakephp/cakephp/src/Database/Schema/CachedCollection.php, line 93
+Cake\Database\Schema\CachedCollection->describe() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 528
+Cake\ORM\Table->getSchema() /var/www/html/vendor/cakephp/cakephp/src/ORM/Query.php, line 309
+Cake\ORM\Query->addDefaultTypes() /var/www/html/vendor/cakephp/cakephp/src/ORM/Query.php, line 185
+Cake\ORM\Query->__construct() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 1763
+Cake\ORM\Table->selectQuery() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 1281
+Cake\ORM\Table->find() /var/www/html/src/Controller/Statistics/UtmController.php, line 21
+App\Controller\Statistics\UtmController->index() /var/www/html/vendor/cakephp/cakephp/src/Controller/Controller.php, line 560
+Cake\Controller\Controller->invokeAction() /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 140
+Cake\Controller\ControllerFactory->handle() /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 115
+Cake\Controller\ControllerFactory->invoke() /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php, line 325
+Cake\Http\BaseApplication->handle() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 86
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php, line 176
+Cake\Http\Middleware\CsrfProtectionMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php, line 157
+Cake\Http\Middleware\BodyParserMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php, line 189
+Cake\Routing\Middleware\RoutingMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php, line 68
+Cake\Routing\Middleware\AssetMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 149
+Cake\Error\Middleware\ErrorHandlerMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 60
+DebugKit\Middleware\DebugKitMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 67
+Cake\Http\Runner->run() /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php, line 99
+Cake\Http\Server->run() /var/www/html/webroot/index.php, line 37
+[main]
+
+2026-04-16 17:32:32 warning: Could not apply permission mask "/var/www/html/tmp/cache/models/myapp_cake_model_default_utm_data" on cache file "436"
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 404
+Cake\Cache\Engine\FileEngine->_setKey() /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 123
+Cake\Cache\Engine\FileEngine->set() /var/www/html/vendor/cakephp/debug_kit/src/Cache/Engine/DebugEngine.php, line 151
+DebugKit\Cache\Engine\DebugEngine->set() /var/www/html/vendor/cakephp/cakephp/src/Database/Schema/CachedCollection.php, line 93
+Cake\Database\Schema\CachedCollection->describe() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 528
+Cake\ORM\Table->getSchema() /var/www/html/vendor/cakephp/cakephp/src/ORM/Query.php, line 309
+Cake\ORM\Query->addDefaultTypes() /var/www/html/vendor/cakephp/cakephp/src/ORM/Query.php, line 185
+Cake\ORM\Query->__construct() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 1763
+Cake\ORM\Table->selectQuery() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 1281
+Cake\ORM\Table->find() /var/www/html/src/Controller/Statistics/UtmController.php, line 21
+App\Controller\Statistics\UtmController->index() /var/www/html/vendor/cakephp/cakephp/src/Controller/Controller.php, line 560
+Cake\Controller\Controller->invokeAction() /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 140
+Cake\Controller\ControllerFactory->handle() /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php, line 115
+Cake\Controller\ControllerFactory->invoke() /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php, line 325
+Cake\Http\BaseApplication->handle() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 86
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php, line 176
+Cake\Http\Middleware\CsrfProtectionMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php, line 157
+Cake\Http\Middleware\BodyParserMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php, line 189
+Cake\Routing\Middleware\RoutingMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php, line 68
+Cake\Routing\Middleware\AssetMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php, line 149
+Cake\Error\Middleware\ErrorHandlerMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 60
+DebugKit\Middleware\DebugKitMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 67
+Cake\Http\Runner->run() /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php, line 99
+Cake\Http\Server->run() /var/www/html/webroot/index.php, line 37
+[main]
+
+2026-04-16 17:32:33 warning: chmod() [<a href='https://secure.php.net/function.chmod'>function.chmod</a>]: Operation not permitted
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 399
+Cake\Cache\Engine\FileEngine->_setKey() /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 123
+Cake\Cache\Engine\FileEngine->set() /var/www/html/vendor/cakephp/debug_kit/src/Cache/Engine/DebugEngine.php, line 151
+DebugKit\Cache\Engine\DebugEngine->set() /var/www/html/vendor/cakephp/cakephp/src/Database/Schema/CachedCollection.php, line 93
+Cake\Database\Schema\CachedCollection->describe() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 528
+Cake\ORM\Table->getSchema() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 673
+Cake\ORM\Table->getPrimaryKey() /var/www/html/vendor/cakephp/cakephp/src/ORM/Marshaller.php, line 183
+Cake\ORM\Marshaller->one() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 2842
+Cake\ORM\Table->newEntity() /var/www/html/vendor/cakephp/debug_kit/src/ToolbarService.php, line 280
+DebugKit\ToolbarService->saveData() /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 67
+DebugKit\Middleware\DebugKitMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 67
+Cake\Http\Runner->run() /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php, line 99
+Cake\Http\Server->run() /var/www/html/webroot/index.php, line 37
+[main]
+
+2026-04-16 17:32:33 warning: Could not apply permission mask "/var/www/html/tmp/cache/models/myapp_cake_model_debug_kit_requests" on cache file "436"
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 404
+Cake\Cache\Engine\FileEngine->_setKey() /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 123
+Cake\Cache\Engine\FileEngine->set() /var/www/html/vendor/cakephp/debug_kit/src/Cache/Engine/DebugEngine.php, line 151
+DebugKit\Cache\Engine\DebugEngine->set() /var/www/html/vendor/cakephp/cakephp/src/Database/Schema/CachedCollection.php, line 93
+Cake\Database\Schema\CachedCollection->describe() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 528
+Cake\ORM\Table->getSchema() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 673
+Cake\ORM\Table->getPrimaryKey() /var/www/html/vendor/cakephp/cakephp/src/ORM/Marshaller.php, line 183
+Cake\ORM\Marshaller->one() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 2842
+Cake\ORM\Table->newEntity() /var/www/html/vendor/cakephp/debug_kit/src/ToolbarService.php, line 280
+DebugKit\ToolbarService->saveData() /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 67
+DebugKit\Middleware\DebugKitMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 67
+Cake\Http\Runner->run() /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php, line 99
+Cake\Http\Server->run() /var/www/html/webroot/index.php, line 37
+[main]
+
+2026-04-16 17:32:33 warning: chmod() [<a href='https://secure.php.net/function.chmod'>function.chmod</a>]: Operation not permitted
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 399
+Cake\Cache\Engine\FileEngine->_setKey() /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 123
+Cake\Cache\Engine\FileEngine->set() /var/www/html/vendor/cakephp/debug_kit/src/Cache/Engine/DebugEngine.php, line 151
+DebugKit\Cache\Engine\DebugEngine->set() /var/www/html/vendor/cakephp/cakephp/src/Database/Schema/CachedCollection.php, line 93
+Cake\Database\Schema\CachedCollection->describe() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 528
+Cake\ORM\Table->getSchema() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 673
+Cake\ORM\Table->getPrimaryKey() /var/www/html/vendor/cakephp/cakephp/src/ORM/Marshaller.php, line 183
+Cake\ORM\Marshaller->one() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 2842
+Cake\ORM\Table->newEntity() /var/www/html/vendor/cakephp/cakephp/src/ORM/Association.php, line 1195
+Cake\ORM\Association->__call() /var/www/html/vendor/cakephp/debug_kit/src/ToolbarService.php, line 297
+DebugKit\ToolbarService->saveData() /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 67
+DebugKit\Middleware\DebugKitMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 67
+Cake\Http\Runner->run() /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php, line 99
+Cake\Http\Server->run() /var/www/html/webroot/index.php, line 37
+[main]
+
+2026-04-16 17:32:33 warning: Could not apply permission mask "/var/www/html/tmp/cache/models/myapp_cake_model_debug_kit_panels" on cache file "436"
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 404
+Cake\Cache\Engine\FileEngine->_setKey() /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 123
+Cake\Cache\Engine\FileEngine->set() /var/www/html/vendor/cakephp/debug_kit/src/Cache/Engine/DebugEngine.php, line 151
+DebugKit\Cache\Engine\DebugEngine->set() /var/www/html/vendor/cakephp/cakephp/src/Database/Schema/CachedCollection.php, line 93
+Cake\Database\Schema\CachedCollection->describe() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 528
+Cake\ORM\Table->getSchema() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 673
+Cake\ORM\Table->getPrimaryKey() /var/www/html/vendor/cakephp/cakephp/src/ORM/Marshaller.php, line 183
+Cake\ORM\Marshaller->one() /var/www/html/vendor/cakephp/cakephp/src/ORM/Table.php, line 2842
+Cake\ORM\Table->newEntity() /var/www/html/vendor/cakephp/cakephp/src/ORM/Association.php, line 1195
+Cake\ORM\Association->__call() /var/www/html/vendor/cakephp/debug_kit/src/ToolbarService.php, line 297
+DebugKit\ToolbarService->saveData() /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 67
+DebugKit\Middleware\DebugKitMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 67
+Cake\Http\Runner->run() /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php, line 99
+Cake\Http\Server->run() /var/www/html/webroot/index.php, line 37
+[main]
+
+2026-04-16 17:32:33 error: [Cake\Cache\Exception\InvalidArgumentException] The "_cake_core_" cache configuration does not exist. in /var/www/html/vendor/cakephp/cakephp/src/Cache/Cache.php on line 151
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Cache/Cache.php:235
+- /var/www/html/vendor/cakephp/cakephp/src/I18n/I18n.php:74
+- /var/www/html/vendor/cakephp/cakephp/src/I18n/I18n.php:141
+- /var/www/html/vendor/cakephp/cakephp/src/I18n/functions.php:89
+- /var/www/html/vendor/cakephp/cakephp/src/I18n/Number.php:119
+- /var/www/html/vendor/cakephp/debug_kit/src/Panel/TimerPanel.php:126
+- /var/www/html/vendor/cakephp/debug_kit/src/ToolbarService.php:296
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+2026-04-16 17:32:34 warning: Unable to emit headers. Headers sent in file=/var/www/html/vendor/cakephp/cakephp/src/Error/Renderer/HtmlErrorRenderer.php line=37
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php /var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php, line 71
+Cake\Http\ResponseEmitter->emit() /var/www/html/vendor/cakephp/cakephp/src/Error/Renderer/WebExceptionRenderer.php, line 321
+Cake\Error\Renderer\WebExceptionRenderer->write() /var/www/html/vendor/cakephp/cakephp/src/Error/ExceptionTrap.php, line 250
+Cake\Error\ExceptionTrap->handleException() [internal], line ??
+[main]
+
+2026-04-16 17:32:34 warning: Cannot modify header information - headers already sent by (output started at /var/www/html/vendor/cakephp/cakephp/src/Error/Renderer/HtmlErrorRenderer.php:37)
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php /var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php, line 168
+Cake\Http\ResponseEmitter->emitStatusLine() /var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php, line 74
+Cake\Http\ResponseEmitter->emit() /var/www/html/vendor/cakephp/cakephp/src/Error/Renderer/WebExceptionRenderer.php, line 321
+Cake\Error\Renderer\WebExceptionRenderer->write() /var/www/html/vendor/cakephp/cakephp/src/Error/ExceptionTrap.php, line 250
+Cake\Error\ExceptionTrap->handleException() [internal], line ??
+[main]
+
+2026-04-16 17:32:34 warning: Cannot modify header information - headers already sent by (output started at /var/www/html/vendor/cakephp/cakephp/src/Error/Renderer/HtmlErrorRenderer.php:37)
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php /var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php, line 197
+Cake\Http\ResponseEmitter->emitHeaders() /var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php, line 75
+Cake\Http\ResponseEmitter->emit() /var/www/html/vendor/cakephp/cakephp/src/Error/Renderer/WebExceptionRenderer.php, line 321
+Cake\Error\Renderer\WebExceptionRenderer->write() /var/www/html/vendor/cakephp/cakephp/src/Error/ExceptionTrap.php, line 250
+Cake\Error\ExceptionTrap->handleException() [internal], line ??
+[main]
+
+2026-04-16 17:36:22 warning: chmod() [<a href='https://secure.php.net/function.chmod'>function.chmod</a>]: Operation not permitted
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 399
+Cake\Cache\Engine\FileEngine->_setKey() /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 123
+Cake\Cache\Engine\FileEngine->set() /var/www/html/vendor/cakephp/debug_kit/src/Cache/Engine/DebugEngine.php, line 151
+DebugKit\Cache\Engine\DebugEngine->set() /var/www/html/vendor/cakephp/cakephp/src/I18n/TranslatorRegistry.php, line 211
+Cake\I18n\TranslatorRegistry->get() /var/www/html/vendor/cakephp/cakephp/src/I18n/TranslatorRegistry.php, line 255
+Cake\I18n\TranslatorRegistry->createInstance() /var/www/html/vendor/cakephp/cakephp/src/I18n/TranslatorRegistry.php, line 240
+Cake\I18n\TranslatorRegistry->_getTranslator() /var/www/html/vendor/cakephp/cakephp/src/I18n/TranslatorRegistry.php, line 210
+Cake\I18n\TranslatorRegistry->get() /var/www/html/vendor/cakephp/cakephp/src/I18n/I18n.php, line 148
+Cake\I18n\I18n::getTranslator() /var/www/html/vendor/cakephp/cakephp/src/I18n/functions.php, line 89
+/var/www/html/vendor/cakephp/cakephp/src/I18n/Number.php /var/www/html/vendor/cakephp/cakephp/src/I18n/Number.php, line 119
+Cake\I18n\Number::toReadableSize() /var/www/html/vendor/cakephp/debug_kit/src/Panel/TimerPanel.php, line 126
+DebugKit\Panel\TimerPanel->summary() /var/www/html/vendor/cakephp/debug_kit/src/ToolbarService.php, line 296
+DebugKit\ToolbarService->saveData() /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 67
+DebugKit\Middleware\DebugKitMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 67
+Cake\Http\Runner->run() /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php, line 99
+Cake\Http\Server->run() /var/www/html/webroot/index.php, line 37
+[main]
+
+2026-04-16 17:36:22 warning: Could not apply permission mask "/var/www/html/tmp/cache/persistent/myapp_cake_core_translations.default.en_US" on cache file "436"
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 404
+Cake\Cache\Engine\FileEngine->_setKey() /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 123
+Cake\Cache\Engine\FileEngine->set() /var/www/html/vendor/cakephp/debug_kit/src/Cache/Engine/DebugEngine.php, line 151
+DebugKit\Cache\Engine\DebugEngine->set() /var/www/html/vendor/cakephp/cakephp/src/I18n/TranslatorRegistry.php, line 211
+Cake\I18n\TranslatorRegistry->get() /var/www/html/vendor/cakephp/cakephp/src/I18n/TranslatorRegistry.php, line 255
+Cake\I18n\TranslatorRegistry->createInstance() /var/www/html/vendor/cakephp/cakephp/src/I18n/TranslatorRegistry.php, line 240
+Cake\I18n\TranslatorRegistry->_getTranslator() /var/www/html/vendor/cakephp/cakephp/src/I18n/TranslatorRegistry.php, line 210
+Cake\I18n\TranslatorRegistry->get() /var/www/html/vendor/cakephp/cakephp/src/I18n/I18n.php, line 148
+Cake\I18n\I18n::getTranslator() /var/www/html/vendor/cakephp/cakephp/src/I18n/functions.php, line 89
+/var/www/html/vendor/cakephp/cakephp/src/I18n/Number.php /var/www/html/vendor/cakephp/cakephp/src/I18n/Number.php, line 119
+Cake\I18n\Number::toReadableSize() /var/www/html/vendor/cakephp/debug_kit/src/Panel/TimerPanel.php, line 126
+DebugKit\Panel\TimerPanel->summary() /var/www/html/vendor/cakephp/debug_kit/src/ToolbarService.php, line 296
+DebugKit\ToolbarService->saveData() /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 67
+DebugKit\Middleware\DebugKitMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 67
+Cake\Http\Runner->run() /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php, line 99
+Cake\Http\Server->run() /var/www/html/webroot/index.php, line 37
+[main]
+
+2026-04-16 17:36:22 warning: chmod() [<a href='https://secure.php.net/function.chmod'>function.chmod</a>]: Operation not permitted
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 399
+Cake\Cache\Engine\FileEngine->_setKey() /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 123
+Cake\Cache\Engine\FileEngine->set() /var/www/html/vendor/cakephp/debug_kit/src/Cache/Engine/DebugEngine.php, line 151
+DebugKit\Cache\Engine\DebugEngine->set() /var/www/html/vendor/cakephp/cakephp/src/I18n/TranslatorRegistry.php, line 211
+Cake\I18n\TranslatorRegistry->get() /var/www/html/vendor/cakephp/cakephp/src/I18n/I18n.php, line 148
+Cake\I18n\I18n::getTranslator() /var/www/html/vendor/cakephp/cakephp/src/I18n/functions.php, line 89
+/var/www/html/vendor/cakephp/cakephp/src/I18n/Number.php /var/www/html/vendor/cakephp/cakephp/src/I18n/Number.php, line 119
+Cake\I18n\Number::toReadableSize() /var/www/html/vendor/cakephp/debug_kit/src/Panel/TimerPanel.php, line 126
+DebugKit\Panel\TimerPanel->summary() /var/www/html/vendor/cakephp/debug_kit/src/ToolbarService.php, line 296
+DebugKit\ToolbarService->saveData() /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 67
+DebugKit\Middleware\DebugKitMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 67
+Cake\Http\Runner->run() /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php, line 99
+Cake\Http\Server->run() /var/www/html/webroot/index.php, line 37
+[main]
+
+2026-04-16 17:36:22 warning: Could not apply permission mask "/var/www/html/tmp/cache/persistent/myapp_cake_core_translations.cake.en_US" on cache file "436"
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 404
+Cake\Cache\Engine\FileEngine->_setKey() /var/www/html/vendor/cakephp/cakephp/src/Cache/Engine/FileEngine.php, line 123
+Cake\Cache\Engine\FileEngine->set() /var/www/html/vendor/cakephp/debug_kit/src/Cache/Engine/DebugEngine.php, line 151
+DebugKit\Cache\Engine\DebugEngine->set() /var/www/html/vendor/cakephp/cakephp/src/I18n/TranslatorRegistry.php, line 211
+Cake\I18n\TranslatorRegistry->get() /var/www/html/vendor/cakephp/cakephp/src/I18n/I18n.php, line 148
+Cake\I18n\I18n::getTranslator() /var/www/html/vendor/cakephp/cakephp/src/I18n/functions.php, line 89
+/var/www/html/vendor/cakephp/cakephp/src/I18n/Number.php /var/www/html/vendor/cakephp/cakephp/src/I18n/Number.php, line 119
+Cake\I18n\Number::toReadableSize() /var/www/html/vendor/cakephp/debug_kit/src/Panel/TimerPanel.php, line 126
+DebugKit\Panel\TimerPanel->summary() /var/www/html/vendor/cakephp/debug_kit/src/ToolbarService.php, line 296
+DebugKit\ToolbarService->saveData() /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php, line 67
+DebugKit\Middleware\DebugKitMiddleware->process() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 82
+Cake\Http\Runner->handle() /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php, line 67
+Cake\Http\Runner->run() /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php, line 99
+Cake\Http\Server->run() /var/www/html/webroot/index.php, line 37
+[main]
+
+2026-04-16 17:36:23 warning: Unable to emit headers. Headers sent in file=/var/www/html/vendor/cakephp/cakephp/src/Error/Renderer/HtmlErrorRenderer.php line=37
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php /var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php, line 71
+Cake\Http\ResponseEmitter->emit() /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php, line 137
+Cake\Http\Server->emit() /var/www/html/webroot/index.php, line 37
+[main]
+
+2026-04-16 17:36:23 warning: Cannot modify header information - headers already sent by (output started at /var/www/html/vendor/cakephp/cakephp/src/Error/Renderer/HtmlErrorRenderer.php:37)
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php /var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php, line 168
+Cake\Http\ResponseEmitter->emitStatusLine() /var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php, line 74
+Cake\Http\ResponseEmitter->emit() /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php, line 137
+Cake\Http\Server->emit() /var/www/html/webroot/index.php, line 37
+[main]
+
+2026-04-16 17:36:23 warning: Cannot modify header information - headers already sent by (output started at /var/www/html/vendor/cakephp/cakephp/src/Error/Renderer/HtmlErrorRenderer.php:37)
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php /var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php, line 197
+Cake\Http\ResponseEmitter->emitHeaders() /var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php, line 75
+Cake\Http\ResponseEmitter->emit() /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php, line 137
+Cake\Http\Server->emit() /var/www/html/webroot/index.php, line 37
+[main]
+
+2026-04-16 17:36:23 warning: Cannot modify header information - headers already sent by (output started at /var/www/html/vendor/cakephp/cakephp/src/Error/Renderer/HtmlErrorRenderer.php:37)
+Request URL: /statistics/utm/list
+Client IP: 172.18.0.1
+Trace:
+/var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php /var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php, line 197
+Cake\Http\ResponseEmitter->emitHeaders() /var/www/html/vendor/cakephp/cakephp/src/Http/ResponseEmitter.php, line 75
+Cake\Http\ResponseEmitter->emit() /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php, line 137
+Cake\Http\Server->emit() /var/www/html/webroot/index.php, line 37
+[main]
+
+2026-04-16 17:46:52 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 17:53:07 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 17:53:31 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 17:58:32 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 17:58:47 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 17:59:06 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 17:59:48 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:00:05 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:01:05 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:01:15 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:01:27 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:02:30 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:02:42 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:03:00 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:03:05 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:05:35 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:07:34 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:08:06 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:09:44 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:09:48 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:09:50 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:09:52 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:09:56 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:09:58 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:12:08 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:12:25 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:13:46 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:13:51 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:15:05 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:15:21 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:16:54 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:16:58 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:16:59 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:17:01 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:17:02 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:17:03 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:17:05 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:17:07 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:18:22 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:18:28 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:18:42 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:20:27 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:21:11 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:21:41 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
+2026-04-16 18:21:51 error: [Cake\Http\Exception\MissingControllerException] Controller class .wellKnown could not be found. in /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php on line 338
+Exception Attributes: array (
+  'controller' => '.wellKnown',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+  'class' => '.wellKnown',
+)
+Stack Trace:
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:323
+- /var/www/html/vendor/cakephp/cakephp/src/Controller/ControllerFactory.php:73
+- /var/www/html/vendor/cakephp/cakephp/src/Http/BaseApplication.php:320
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:86
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/CsrfProtectionMiddleware.php:176
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Middleware/BodyParserMiddleware.php:157
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/RoutingMiddleware.php:189
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Routing/Middleware/AssetMiddleware.php:72
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Error/Middleware/ErrorHandlerMiddleware.php:149
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/debug_kit/src/Middleware/DebugKitMiddleware.php:60
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:82
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Runner.php:67
+- /var/www/html/vendor/cakephp/cakephp/src/Http/Server.php:99
+- /var/www/html/webroot/index.php:37
+- [main]:
+
+Request URL: /.well-known/appspecific/com.chrome.devtools.json
+Client IP: 172.18.0.1
