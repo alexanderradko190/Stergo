@@ -1,0 +1,31 @@
+{
+    "name": "stergo/utm-tree",
+    "description": "UTM tree app on CakePHP 2",
+    "license": "MIT",
+    "type": "project",
+    "homepage": "https://cakephp.org",
+    "require": {
+        "php": ">=7.2 <8.0",
+        "cakephp/cakephp": "^2.10",
+        "robmorgan/phinx": "^0.13"
+    },
+    "autoload": {
+        "classmap": [
+            "app/"
+        ]
+    },
+    "config": {
+        "sort-packages": true,
+        "platform": {
+            "php": "7.4.33"
+        },
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": false,
+            "cakephp/plugin-installer": false
+        }
+    },
+    "scripts": {
+        "migrate": "phinx migrate -e development",
+        "seed": "phinx seed:run -e development -s UtmDataSeed"
+    }
+}
